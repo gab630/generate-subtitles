@@ -400,7 +400,7 @@
     }
 
     function wrapText(text, maxWidth) {
-      const paragraphs = text.split('
+      const paragraphs = text.split('\n');
 ');
       const lines = [];
       for (const p of paragraphs) {
@@ -566,7 +566,7 @@
       renderCues();
     });
 
-    btnExportSrt.addEventListener('click', () => {
+    btnExportSrt:\n.addEventListener('click', () => {
       if (cues.length === 0) return;
       cues.sort((a, b) => a.time - b.time);
       let srt = '';
